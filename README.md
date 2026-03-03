@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+- 🪴 I'm currently learning GitHub, again 😁
+- 🚀 I'm currently working on small projects
+- 👯 I'm looking to collabrate on real projects
 <!--
 **stanleymensah/stanleymensah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
